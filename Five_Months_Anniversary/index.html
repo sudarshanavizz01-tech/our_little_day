@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Something For You 🤍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="welcome-body">
+
+    <div class="welcome-hearts">
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+        <span>♡</span>
+    </div>
+
+    <main class="welcome-container">
+
+        <p class="welcome-subtitle">A LITTLE SOMETHING FOR YOU</p>
+
+        <p class="welcome-dates">
+            15 JULY 2026 — 15 DECEMBER 2026
+        </p>
+
+        <div class="welcome-heart">♡</div>
+
+        <h1>I made<br>something special for you.</h1>
+
+        <p class="welcome-description">
+            From July 15 to December 15,
+            five beautiful months have passed.
+            <br><br>
+            I made this little world just for you,
+            filled with memories, feelings and love.
+            <br><br>
+            Take your time and explore every little part.
+        </p>
+
+        <a href="home.html" class="welcome-button">
+            Open Your Gift ♡
+        </a>
+
+        <p class="welcome-footer">
+            Made with love, just for you.
+        </p>
+
+    </main>
+
+    <script>
+        const giftButton = document.querySelector(".welcome-button");
+
+        giftButton.addEventListener("click", function(event) {
+            event.preventDefault();
+
+            document.querySelector(".welcome-container").classList.add("fade-out");
+
+            setTimeout(function() {
+                window.location.href = "home.html";
+            }, 800);
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,1262 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #f8f5ed;
+    color: #493b32;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fdfbf6;
+    box-shadow: 0 3px 15px rgba(70, 50, 35, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #713b43;
+}
+
+nav a {
+    text-decoration: none;
+    color: #59443d;
+    margin-left: 25px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b18a55;
+}
+
+/* =========================
+   HOMEPAGE
+========================= */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(38, 29, 25, 0.22),
+            rgba(38, 29, 25, 0.30)
+        ),
+        url("./assets/background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 50px;
+
+    background: rgba(253, 250, 242, 0.42);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    box-shadow: 0 10px 35px rgba(40, 25, 20, 0.12);
+}
+
+.subtitle {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #713b43;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 55px;
+    color: #562d35;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+h1 span {
+    color: #9b7049;
+}
+
+.description {
+    font-size: 19px;
+    color: #493b32;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #713b43;
+    color: #fffaf0;
+    text-decoration: none;
+    border-radius: 35px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a17b50;
+    transform: translateY(-4px);
+}
+
+/* =========================
+   MEMORIES PAGE
+========================= */
+
+.memory-page {
+    min-height: 90vh;
+    padding: 80px 8%;
+    text-align: center;
+    background: #f8f5ed;
+}
+
+.section-subtitle {
+    color: #a17b50;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.memory-page h1 {
+    font-size: 45px;
+    color: #713b43;
+    margin-bottom: 20px;
+}
+
+.memory-intro {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    color: #66534a;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 300px));
+    justify-content: center;
+    gap: 30px;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.memory-card {
+    background: #fffdf8;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(70, 50, 35, 0.10);
+    transition: 0.3s;
+}
+
+.memory-card:hover {
+    transform: translateY(-7px);
+}
+
+.memory-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.memory-card h2 {
+    color: #713b43;
+    margin: 18px 0 10px;
+    font-size: 22px;
+}
+
+.memory-card p {
+    color: #746056;
+    line-height: 1.6;
+    padding-bottom: 10px;
+}
+
+/* =========================
+   LOVE LETTER PAGE
+========================= */
+
+.love-letter-page {
+    min-height: 90vh;
+    padding: 75px 20px;
+    text-align: center;
+    background: #f2eee3;
+}
+
+.love-letter-page > h1 {
+    font-size: 45px;
+    color: #713b43;
+    margin-bottom: 15px;
+}
+
+.letter-intro {
+    color: #66534a;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.love-letter {
+    max-width: 750px;
+    margin: auto;
+    padding: 55px 65px;
+    text-align: left;
+
+    background: #fffdf7;
+    border: 1px solid #d8c8a9;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 35px rgba(70, 50, 35, 0.12);
+}
+
+.letter-decoration {
+    text-align: center;
+    font-size: 40px;
+    color: #a17b50;
+    margin-bottom: 25px;
+}
+
+.love-letter > h2 {
+    color: #713b43;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.love-letter > p {
+    white-space: pre-line;
+    font-size: 17px;
+    color: #55463e;
+    line-height: 2;
+}
+
+.letter-ending {
+    margin-top: 35px;
+    color: #66534a;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.letter-ending h2 {
+    color: #9b7049;
+    font-size: 30px;
+    margin-top: 8px;
+}
+
+.bottom-message {
+    margin-top: 40px;
+    color: #713b43;
+    font-size: 17px;
+    font-style: italic;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #49343a;
+    color: #f8f1df;
+    font-size: 15px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 85vh;
+        padding: 25px 15px;
+    }
+
+    .hero-content {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .memory-gallery {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+    }
+
+    .memory-page {
+        padding: 55px 20px;
+    }
+
+    .memory-page h1,
+    .love-letter-page > h1 {
+        font-size: 32px;
+    }
+
+    .love-letter-page {
+        padding: 50px 15px;
+    }
+
+    .love-letter {
+        padding: 35px 25px;
+    }
+
+    .love-letter > p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .memory-card img {
+        aspect-ratio: 1 / 1;
+    }
+}
+
+/* SURPRISE PAGE */
+
+.surprise-page {
+    min-height: 90vh;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f8f5ed, #eae3d4);
+}
+
+.surprise-page h1 {
+    color: #713b43;
+    font-size: 45px;
+}
+
+.surprise-intro {
+    color: #66534a;
+    font-size: 18px;
+    margin: 20px 0 40px;
+    line-height: 1.8;
+}
+
+.surprise-box {
+    max-width: 600px;
+    margin: auto;
+    padding: 50px 35px;
+    background: #fffdf7;
+    border: 1px solid #d8c8a9;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(70, 50, 35, 0.12);
+}
+
+.surprise-heart {
+    font-size: 65px;
+    color: #a17b50;
+    margin-bottom: 15px;
+}
+
+.surprise-box h2 {
+    color: #713b43;
+    margin-bottom: 20px;
+}
+
+.surprise-box > p {
+    color: #66534a;
+    margin-bottom: 25px;
+}
+
+#secret-message {
+    display: none;
+    margin-top: 35px;
+    padding: 25px;
+    background: #f8f5ed;
+    border-radius: 12px;
+    animation: reveal 1s ease;
+}
+
+#secret-message p {
+    white-space: pre-line;
+    color: #55463e;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.surprise-signature {
+    margin-top: 25px;
+    color: #9b7049;
+    font-size: 20px;
+    font-style: italic;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .surprise-page h1 {
+        font-size: 34px;
+    }
+
+    .surprise-box {
+        padding: 35px 20px;
+    }
+
+    #secret-message p {
+        font-size: 15px;
+    }
+}
+/* ANNIVERSARY COUNTDOWN */
+.countdown-section {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f8f5ed;
+}
+
+.countdown-section h2 {
+    color: #713b43;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.countdown-section > p {
+    color: #66534a;
+    line-height: 1.8;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+#countdown div {
+    background: #fffdf7;
+    border: 1px solid #d8c8a9;
+    border-radius: 12px;
+    padding: 22px;
+    min-width: 100px;
+    box-shadow: 0 5px 15px rgba(70, 50, 35, 0.08);
+}
+
+#countdown span {
+    display: block;
+    color: #713b43;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+#countdown small {
+    color: #a17b50;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    #countdown {
+        gap: 10px;
+    }
+
+    #countdown div {
+        min-width: 75px;
+        padding: 15px;
+    }
+
+    #countdown span {
+        font-size: 27px;
+    }
+}
+/* HOMEPAGE ENTRANCE ANIMATION */
+
+.hero-content {
+    animation: romanticEntrance 1.8s ease-out;
+}
+
+@keyframes romanticEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 2px rgba(161, 123, 80, 0.1);
+    }
+
+    to {
+        text-shadow: 0 0 12px rgba(161, 123, 80, 0.3);
+    }
+}
+/* FLOATING GOLDEN HEARTS */
+
+.floating-hearts {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.floating-hearts span {
+    position: absolute;
+    bottom: -50px;
+    color: #3c0914;
+    font-size: 25px;
+    opacity: 0;
+    animation: floatHeart 9s linear infinite;
+}
+
+.floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(3) {
+    left: 55%;
+    animation-delay: 4s;
+}
+
+.floating-hearts span:nth-child(4) {
+    left: 75%;
+    animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(5) {
+    left: 90%;
+    animation-delay: 3s;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.6;
+    }
+
+    80% {
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(30deg);
+        opacity: 0;
+    }
+}
+/* ANNIVERSARY MUSIC BUTTON */
+
+#music-button {
+    margin: 20px 0 0 12px;
+    padding: 13px 25px;
+    background: transparent;
+    color: #713b43;
+    border: 1px solid #a17b50;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#music-button:hover {
+    background: #713b43;
+    color: #fffdf7;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(113, 59, 67, 0.2);
+}
+
+@media (max-width: 600px) {
+    #music-button {
+        margin: 15px 0;
+    }
+}
+/* WELCOME SCREEN */
+
+.welcome-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(
+        135deg,
+        #f8f5ed,
+        #e9dfcf,
+        #f8f5ed
+    );
+}
+
+.welcome-container {
+    position: relative;
+    z-index: 3;
+    width: 90%;
+    max-width: 650px;
+    padding: 65px 35px;
+    text-align: center;
+    background: rgba(255, 253, 247, 0.75);
+    border: 1px solid #d8c8a9;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(70, 50, 35, 0.12);
+    animation: welcomeAppear 1.8s ease;
+}
+
+.welcome-subtitle {
+    color: #a17b50;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.welcome-heart {
+    font-size: 65px;
+    color: #a17b50;
+    margin-bottom: 15px;
+}
+
+.welcome-container h1 {
+    color: #713b43;
+    font-size: 42px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.welcome-description {
+    color: #66534a;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.welcome-button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #713b43;
+    color: #fffdf7;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.welcome-button:hover {
+    background: #a17b50;
+    transform: translateY(-4px);
+}
+
+.welcome-footer {
+    margin-top: 35px;
+    color: #a17b50;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.welcome-hearts span {
+    position: absolute;
+    color: #b89a70;
+    font-size: 30px;
+    opacity: 0.5;
+    animation: welcomeFloat 8s linear infinite;
+}
+
+.welcome-hearts span:nth-child(1) {
+    left: 10%;
+    top: 20%;
+}
+
+.welcome-hearts span:nth-child(2) {
+    left: 80%;
+    top: 15%;
+    animation-delay: 2s;
+}
+
+.welcome-hearts span:nth-child(3) {
+    left: 20%;
+    top: 75%;
+    animation-delay: 3s;
+}
+
+.welcome-hearts span:nth-child(4) {
+    left: 85%;
+    top: 70%;
+    animation-delay: 1s;
+}
+
+.welcome-hearts span:nth-child(5) {
+    left: 50%;
+    top: 90%;
+    animation-delay: 4s;
+}
+
+@keyframes welcomeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes welcomeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-25px);
+    }
+}
+
+@media (max-width: 600px) {
+    .welcome-container {
+        padding: 45px 22px;
+    }
+
+    .welcome-container h1 {
+        font-size: 30px;
+    }
+
+    .welcome-description {
+        font-size: 15px;
+    }
+}
+.welcome-dates {
+    color: #a17b50;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+/* WELCOME EXIT ANIMATION */
+
+.welcome-container {
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.welcome-container.fade-out {
+    opacity: 0;
+    transform: scale(0.95) translateY(-20px);
+}
+.anniversary-date {
+    color: #c5a36b;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+}
+/* Letter Page Photo */
+.letter-photo {
+    width: 230px;
+    height: 230px;
+    margin: 25px auto 35px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 4px solid #d8c8a9;
+    box-shadow: 0 8px 25px rgba(70, 50, 35, 0.15);
+}
+
+.letter-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .letter-photo {
+        width: 190px;
+        height: 190px;
+    }
+}
+/* Surprise Page Photo */
+.surprise-photo {
+    width: 200px;
+    height: 250px;
+    margin: 25px auto 35px;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 4px solid #d8c8a9;
+    box-shadow: 0 8px 25px rgba(70, 50, 35, 0.18);
+}
+
+.surprise-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    .surprise-photo {
+        width: 200px;
+        height: 200px;
+    }
+}
+/* =====================================
+   COMPLETE MOBILE RESPONSIVE OPTIMISATION
+   iPhone SE, all iPhones, Android & Tablets
+===================================== */
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Make buttons easier to tap */
+.button,
+.welcome-button,
+#music-button {
+    min-height: 44px;
+    cursor: pointer;
+}
+
+/* =====================================
+   TABLETS AND SMALL LAPTOPS
+===================================== */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        padding: 20px 4%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-content {
+        max-width: 90%;
+    }
+
+    .love-letter {
+        max-width: 95%;
+    }
+}
+
+/* =====================================
+   IPHONES AND ANDROID PHONES
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    /* HEADER */
+
+    header {
+        width: 100%;
+        padding: 18px 12px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    /* HOMEPAGE */
+
+    .hero {
+        min-height: 85vh;
+        padding: 25px 12px;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        padding: 30px 18px;
+        border-radius: 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+        line-height: 1.35;
+    }
+
+    .subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+        line-height: 1.7;
+    }
+
+    .description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .button {
+        padding: 13px 22px;
+        font-size: 14px;
+        margin: 8px 3px;
+    }
+
+    #music-button {
+        margin: 10px 0;
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+
+    /* MEMORIES PAGE */
+
+    .memory-page {
+        padding: 45px 15px;
+    }
+
+    .memory-page h1 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .memory-intro {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .memory-gallery {
+        width: 100%;
+        max-width: 340px;
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .memory-card {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .memory-card h2 {
+        font-size: 20px;
+    }
+
+    .memory-card p {
+        font-size: 14px;
+    }
+
+    /* LETTER PAGE */
+
+    .love-letter-page {
+        padding: 40px 12px;
+    }
+
+    .love-letter-page > h1 {
+        font-size: 30px;
+    }
+
+    .letter-intro {
+        font-size: 15px;
+        margin-bottom: 25px;
+    }
+
+    .love-letter {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .love-letter > h2 {
+        font-size: 23px;
+    }
+
+    .love-letter > p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .letter-ending {
+        font-size: 15px;
+    }
+
+    .letter-ending h2 {
+        font-size: 25px;
+    }
+
+    .letter-photo {
+        width: 190px;
+        height: 190px;
+        margin: 20px auto 30px;
+    }
+
+    /* SURPRISE PAGE */
+
+    .surprise-page {
+        padding: 45px 15px;
+    }
+
+    .surprise-page h1 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .surprise-intro {
+        font-size: 15px;
+    }
+
+    .surprise-box {
+        width: 100%;
+        padding: 30px 18px;
+    }
+
+    .surprise-box h2 {
+        font-size: 21px;
+    }
+
+    .surprise-photo {
+        width: 200px;
+        height: 200px;
+        margin: 20px auto 30px;
+    }
+
+    #secret-message {
+        padding: 20px 12px;
+    }
+
+    #secret-message p {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* WELCOME PAGE */
+
+    .welcome-body {
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 20px 0;
+    }
+
+    .welcome-container {
+        width: calc(100% - 30px);
+        max-width: 450px;
+        padding: 40px 20px;
+    }
+
+    .welcome-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .welcome-dates {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .welcome-heart {
+        font-size: 55px;
+    }
+
+    .welcome-container h1 {
+        font-size: 29px;
+        line-height: 1.4;
+    }
+
+    .welcome-description {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .welcome-button {
+        padding: 13px 24px;
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 22px 12px;
+        font-size: 13px;
+    }
+
+    .anniversary-date {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+}
+
+/* =====================================
+   EXTRA SMALL PHONES
+   Including ORIGINAL iPhone SE (320px)
+===================================== */
+
+@media screen and (max-width: 360px) {
+
+    header {
+        padding: 15px 8px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero-content {
+        padding: 25px 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .subtitle {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .welcome-container {
+        padding: 35px 15px;
+    }
+
+    .welcome-container h1 {
+        font-size: 25px;
+    }
+
+    .welcome-description {
+        font-size: 13px;
+    }
+
+    .love-letter {
+        padding: 25px 15px;
+    }
+
+    .love-letter > p {
+        font-size: 13px;
+    }
+
+    .surprise-box {
+        padding: 25px 13px;
+    }
+
+    .button,
+    .welcome-button {
+        font-size: 13px;
+        padding: 12px 18px;
+    }
+}
+
+/* =====================================
+   REDUCE ANIMATIONS FOR USERS
+   WHO PREFER LESS MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
